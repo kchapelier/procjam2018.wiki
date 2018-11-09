@@ -1,4 +1,6 @@
-## Application : 
+If you're not much of a reader, just check the "What to test for the beta ?" and "How to report an issue ?" sections of this page.
+
+## Description of the UI : 
 
  * On the top a simple header with two buttons allowing you to save to and load from a json file.
  * In the bottom a footer in which error messages are displayed.
@@ -46,7 +48,11 @@ Honestly, do whatever you want. I'd recommend to first load one of the presets f
  * Anything else, a suggestion, a question or a remark on the clarity of this document, please let me know.
 
 Preferably, send me all this as DM on Twitter.
+Yes, I know that the design of the application is pretty shabby.
 
 ## Presets
+
+
+🏆🏆🏆 
 
 
