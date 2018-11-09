@@ -7,7 +7,7 @@
 
 ## How to use : 
 
-Press space to bring up the node selector, allowing you to add a node in the graph.
+Press space to bring up the node selector, allowing you to add a node in the graph. There are 45 types of node at the time of writing. Some are purely input/generator nodes (image, color, grayscale, linear gradient, bricks, checkers, shape, noises...), others a pure filters (blurs, sharpen, transform, wraps, blend, ...).
 
 Any newly created node is automatically selected, allowing you to see its parameters in the sidebar.
 
@@ -33,4 +33,20 @@ A few things to know to use the tool more efficiently :
 
  * When creating a new node (with at least one input) while having a node (with at least one output) selected in the node graph, the new node will be placed on the right of the selected node and they will be automatically connected.
  * When creating a new node (with at least one input and one output) while having a connection selected in the node graph, the new node will be placed at the middle of connection, connecting itself at both of the connection's nodes.
+
+## What to test for the beta ?
+
+Honestly, do whatever you want. I'd recommend to first load one of the presets further down the page but that's about it.
+
+## How to report an issue ?
+
+ * If you see a graphical bug in the interface, send me screenshot. TBH I've noticed a few graphical bugs on Chrome and I don't think they're fixable on my end.
+ * If you see a parameters which doesn't seem to do anything, tell me which one and send me a save so I can check if it is a bug.
+ * Iy you encounter a bug with the graph (i.e. a node which does not update when its input are updated), please send me a save and if possible tell me what you did to make it happen (it's very likely
+ * Anything else, a suggestion or something, please let me know.
+
+Preferably, send me all this as DM on Twitter.
+
+## Presets
+
 
