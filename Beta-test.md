@@ -43,7 +43,7 @@ Honestly, do whatever you want. I'd recommend to first load one of the presets f
  * If you see a graphical bug in the interface, send me screenshot. TBH I've noticed a few graphical bugs on Chrome and I don't think they're fixable on my end.
  * If you see a parameters which doesn't seem to do anything, tell me which one and send me a save so I can check if it is a bug.
  * Iy you encounter a bug with the graph (i.e. a node which does not update when its input are updated), please send me a save and if possible tell me what you did to make it happen (it's very likely
- * Anything else, a suggestion or something, please let me know.
+ * Anything else, a suggestion, a question or a remark on the clarity of this document, please let me know.
 
 Preferably, send me all this as DM on Twitter.
 
