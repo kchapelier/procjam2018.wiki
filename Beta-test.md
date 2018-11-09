@@ -52,8 +52,4 @@ Please do not share / tweet the url of the application.
 Preferably, send me all this as DM on Twitter.
 Yes, I know that the design of the application is pretty shabby.
 
-## Presets
-
-I'm supposed to have send you the url of the presets, ping me if I forgot...
-
 
