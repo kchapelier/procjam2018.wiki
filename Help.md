@@ -31,5 +31,6 @@ The unselect a node or connection, press ESC.
 
 A few things to know to use the tool more efficiently :
 
- * When creating a new node (with at least one input) while having a node (with at least one output) selected in the node graph, the new node will be placed on the right of the selected node and they will be automatically connected.
- * When creating a new node (with at least one input and one output) while having a connection selected in the node graph, the new node will be placed at the middle of connection, connecting itself at both of the connection's nodes.
+ * When creating a new node (with at least one input) while having a node (with at least one output) selected, the new node will be placed on the right of the selected node and they will be automatically connected.
+ * When creating a new node (with at least one input and one output) while having a connection selected, the new node will be placed at the middle of connection, connecting itself at both of the connection's nodes.
+ * You can easily share a graph by saving it as json, creating a public [gist](https://gist.github.com/) containing the save file and appending ?gist=URL_OF_YOUR_GIST to the application url. Example: http://www.kchapelier.com/procjam2018beta/?gist=https://gist.github.com/kchapelier/69c85cb68ee4610a30548facf69e8bf9
