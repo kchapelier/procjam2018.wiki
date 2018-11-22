@@ -1,5 +1,14 @@
 # Changelogs
 
+## [1.1.0 (2018-11-22)](https://github.com/kchapelier/procjam2018/tree/1.1.0)
+
+ * **Add:** *Normal Blur* node
+ * **Add:** *Normal Rotate* node
+ * **Add:** *Normal Invert* node
+ * **Add:** *Normal Tweak* node
+ * **Add:** *Normal Blend* node
+ * **Fix:** It is possible for the *Shape* node to output value out of the [0, 1] range when using additive blending
+
 ## [1.0.1 (2018-11-17)](https://github.com/kchapelier/procjam2018/tree/1.0.1)
  
  * **Add:** Exposes the kernel size of the *Gaussian blur* node as a parameter
