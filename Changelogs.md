@@ -1,5 +1,23 @@
 # Changelogs
 
+## 1.2.0 (next)
+
+ * **Add:** *Kaleidoscope* node
+ * **Add:** *Octave sum* node
+ * **Add:** *Radial blur* node
+ * **Add:** *Selective blur* node
+ * **Add:** *Jitter filter* node
+ * **Add:** Exposes the *parabola factor* of the *Directional blur* and *Normal blur* nodes as a parameter
+ * **Fix:** *Texture patching* does not tile correctly in *corners* mode
+ * **Fix:** *Fix mask* behavior was not intuitive when threshold was at min and max value
+ * **UI:** Add auto-snapping button in the node graph
+ * **UI:** Prevent history back when scrolling in Chrome for Mac
+ * **UI:** Prevent selection of the whole page when double clicking on the node preview to exit it
+ * **UI:** Implement drag and zoom in the node preview
+ * **UI:** Add toggle-mask button in the node preview
+ * **UI:** Differentiate types of node in the node selector
+ * **UI:** Implement keyboard selection in the node selector (up and down keys)
+
 ## [1.1.0 (2018-11-22)](https://github.com/kchapelier/procjam2018/tree/1.1.0)
 
  * **Add:** *Normal Blur* node
