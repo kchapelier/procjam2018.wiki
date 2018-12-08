@@ -1,6 +1,6 @@
 # Changelogs
 
-## 1.2.0 (next)
+## [1.2.0 (2018-12-08)](https://github.com/kchapelier/procjam2018/tree/1.2.0)
 
  * **Add:** *Kaleidoscope* node
  * **Add:** *Octave sum* node
@@ -10,6 +10,7 @@
  * **Add:** Exposes the *parabola factor* of the *Directional blur* and *Normal blur* nodes as a parameter
  * **Fix:** *Texture patching* does not tile correctly in *corners* mode
  * **Fix:** *Fix mask* behavior was not intuitive when threshold was at min and max value
+ * **Fix:** Deleting a connection from an output linked to multiple inputs of the same node results in a graph that does not always properly update
  * **UI:** Add auto-snapping button in the node graph
  * **UI:** Prevent history back when scrolling in Chrome for Mac
  * **UI:** Prevent selection of the whole page when double clicking on the node preview to exit it
