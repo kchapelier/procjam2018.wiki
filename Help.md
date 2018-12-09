@@ -1,6 +1,6 @@
 ## Description of the UI : 
 
- * On the top a simple header with two buttons allowing you to save to and load from a json file.
+ * On the top a simple header with buttons allowing you to save to and load from a json file, as well as access the present document.
  * In the bottom a footer in which error messages are displayed.
  * On the left, the node graph. It is empty when the app is launched.
  * On the right, a sidebar which is used to display and modify the parameters of any selected node.
@@ -11,17 +11,17 @@ Press space to bring up the node selector, allowing you to add a node in the gra
 
 Any newly created node is automatically selected, allowing you to see its parameters in the sidebar.
 
-The box in the middle of the node is a thumbnail of the node output. You can see a full-window preview of the output of the node by double clicking on it. This still allows you to modify the node parameters in the sidebar. This preview mode can be quit by pressing ESC or double clicking on it.
+The box in the middle of the node is a thumbnail of the node output. You can see a full-window preview of the output of the node by double clicking on it. This still allows you to modify the node parameters in the sidebar. It is possible to drag the view around and to zoom inside it by scrolling. This preview mode can be quit by pressing ESC or double clicking on it.
 
 The circles on the left of the node are its inputs. Some nodes have no input, some have more than one.
 
-The circles on the right of the node are its outputs. Some nodes have no input, some have more than one (ie Channel splitter).
+The circles on the right of the node are its outputs. Some nodes have no output, some have more than one (ie the channel splitter which has an output for each color channel).
 
 You can create a connection between two nodes by dragging from one node output to another node input.
 
 You can delete a connection by clicking on it and pressing DELETE or BACKSPACE. Likewise, nodes can also be deleted in the same fashion.
 
-You can organize the graph by dragging the nodes with the mouse. Dragging the nodes while pressing SHIFT will snap them to a grid.
+You can organize the graph by dragging the nodes with the mouse. Dragging the nodes while pressing SHIFT will snap them to a grid. A button in the corner of the graph allow you to permanently enable this.
 
 You can browse the graph by clicking on an empty space and dragging with the mouse.
 
