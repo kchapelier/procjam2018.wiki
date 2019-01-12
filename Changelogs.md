@@ -2,10 +2,10 @@
 
 ## [1.2.1 (2019-01-12)](https://github.com/kchapelier/procjam2018/tree/1.2.1)
 
+ * **Other:** Fix minor accessibility and SEO issues.
  * **Other:** Use terser to minify the javascript bundle.
  * **Other:** Run the application over https.
  * **Other:** Improve application loading by using gzip compression and aggressive caching on the server side.
- * **Other:** Fix minor accessibility and SEO issues.
 
 ## [1.2.0 (2018-12-08)](https://github.com/kchapelier/procjam2018/tree/1.2.0)
 
