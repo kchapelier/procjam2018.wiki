@@ -2,7 +2,7 @@
 
 ## [1.2.2 (2019-01-19)](https://github.com/kchapelier/procjam2018/tree/1.2.2)
 
- * **UI.:** Normalize all node type names and fixes some typo.
+ * **UI.:** Normalize all node names and fixes some typos.
  * **UI.:** Improve search in node selector (word by word instead of exact expression).
  * **UI.:** The UI state (opened preview and parameters in the sidebar) is now stored in the save files.
  * **UI.:** Make the board dragging smoother, especially on Windows.
