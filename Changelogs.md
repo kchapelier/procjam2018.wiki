@@ -1,11 +1,19 @@
 # Changelogs
 
+## [1.2.2 (2019-01-19)](https://github.com/kchapelier/procjam2018/tree/1.2.2)
+
+ * **UI.:** Normalize all node type names and fixes some typo.
+ * **UI.:** Improve search in node selector (word by word instead of exact expression).
+ * **UI.:** The UI state (opened preview and parameters in the sidebar) is now stored in the save files.
+ * **UI.:** Make the board dragging smoother, especially on Windows.
+ * **Experimental:** Allow to set the resolution of the textures with the ?size= parameter in the url.
+
 ## [1.2.1 (2019-01-12)](https://github.com/kchapelier/procjam2018/tree/1.2.1)
 
- * **Other:** Fix minor accessibility and SEO issues.
- * **Other:** Use terser to minify the javascript bundle.
- * **Other:** Run the application over https.
- * **Other:** Improve application loading by using gzip compression and aggressive caching on the server side.
+ * **Misc.:** Fix minor accessibility and SEO issues.
+ * **Misc.:** Use terser to minify the javascript bundle.
+ * **Misc.:** Run the application over https.
+ * **Misc.:** Improve application loading by using gzip compression and aggressive caching on the server side.
 
 ## [1.2.0 (2018-12-08)](https://github.com/kchapelier/procjam2018/tree/1.2.0)
 
