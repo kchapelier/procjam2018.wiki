@@ -6,7 +6,7 @@
  * **UI.:** Improve search in node selector (word by word instead of exact expression).
  * **UI.:** The UI state (opened preview and parameters in the sidebar) is now stored in the save files.
  * **UI.:** Make the board dragging smoother, especially on Windows.
- * **Experimental:** Allow to set the resolution of the textures with the ?size= parameter in the url.
+ * **Experimental:** Allow to set the resolution of the textures with the `?size=` parameter in the url ([example](https://www.kchapelier.com/graph.ical/?size=128&gist=https://gist.github.com/kchapelier/69c85cb68ee4610a30548facf69e8bf9)).
 
 ## [1.2.1 (2019-01-12)](https://github.com/kchapelier/procjam2018/tree/1.2.1)
 
