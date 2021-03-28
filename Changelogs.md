@@ -1,5 +1,23 @@
 # Changelogs
 
+## [1.3.0 (2021-03-28)](https://github.com/kchapelier/procjam2018/tree/1.3.0)
+
+ * **Add:** *Matcap* node.
+ * **Add:** *Ambiant occlusion* node.
+ * **Add:** *Dither* node.
+ * **Add:** *Voronoise* node.
+ * **Add:** *Swirl* node.
+ * **Add:** *Conic gradient* node.
+ * **Add:** *Radial gradient* node.
+ * **Add:** *Solarize* node.
+ * **Add:** *Anisotropic blur* node.
+ * **Add:** *Cartesian to polar* and *Polar to cartesian* nodes.
+ * **Add:** Add *direction* parameter to *Shape mapper* node.
+ * **Add:** Add *high quality* mode to *Shape* node.
+ * **Fix:** *Blend* sometimes returns values outside of the [0, 1] range.
+ * **Fix:** *HSL Shift*, *Colorspace conversion* and *Color to mask* sometimes introduce hue artifacts when converting from RGB to HSL.
+ * **UI:** Drag & drop an image file directly on the graph to create an image node.
+
 ## [1.2.2 (2019-01-19)](https://github.com/kchapelier/procjam2018/tree/1.2.2)
 
  * **UI.:** Normalize all node names and fixes some typos.
