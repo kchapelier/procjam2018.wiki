@@ -1,5 +1,13 @@
 # Changelogs
 
+## In progress
+ * **Misc:** The save files now store the state of the auto snap toggle.
+ * **Fix:** *Image* nodes created by drag & drop don't snap to the grid when the auto snapping is activated.
+ * **Fix:** Deleting a node while in the preview of the node is possible.
+ * **Fix:** Deselecting a node while in the preview of the node is possible.
+ * **Fix:** Deselecting a node (with ESC) while dragging it with the mouse throws an error.
+ * **Fix:** Deselecting a node does not remove its parameters from the sidebar.
+
 ## [1.3.0 (2021-03-28)](https://github.com/kchapelier/procjam2018/tree/1.3.0)
 
  * **Add:** *Matcap* node.
