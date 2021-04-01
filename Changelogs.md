@@ -1,7 +1,8 @@
 # Changelogs
 
 ## In progress
- * **Misc:** The save files now store the state of the auto snap toggle.
+ * **UI:** It is now possible to duplicate a node by drag & dropping it while pressing the *TBD* key.
+ * **Misc.:** The save files now store the state of the auto snap toggle.
  * **Fix:** *Image* nodes created by drag & drop don't snap to the grid when the auto snapping is activated.
  * **Fix:** Deleting a node while in the preview of the node is possible.
  * **Fix:** Deselecting a node while in the preview of the node is possible.
@@ -28,10 +29,10 @@
 
 ## [1.2.2 (2019-01-19)](https://github.com/kchapelier/procjam2018/tree/1.2.2)
 
- * **UI.:** Normalize all node names and fixes some typos.
- * **UI.:** Improve search in node selector (word by word instead of exact expression).
- * **UI.:** The UI state (opened preview and parameters in the sidebar) is now stored in the save files.
- * **UI.:** Make the board dragging smoother, especially on Windows.
+ * **UI:** Normalize all node names and fixes some typos.
+ * **UI:** Improve search in node selector (word by word instead of exact expression).
+ * **UI:** The UI state (opened preview and parameters in the sidebar) is now stored in the save files.
+ * **UI:** Make the board dragging smoother, especially on Windows.
  * **Experimental:** Allow to set the resolution of the textures with the `?size=` parameter in the url ([example](https://www.kchapelier.com/graph.ical/?size=128&gist=https://gist.github.com/kchapelier/69c85cb68ee4610a30548facf69e8bf9)).
 
 ## [1.2.1 (2019-01-12)](https://github.com/kchapelier/procjam2018/tree/1.2.1)
